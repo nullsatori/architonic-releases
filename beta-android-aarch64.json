@@ -1,7 +1,7 @@
 {
   "version": "0.7.0-beta.7",
   "notes": "- Обновления Windows, Mac и Android публикуются отдельно: одна платформа не ждёт сборку остальных.\n- Android проверяет новые версии и открывает APK в системном установщике.",
-  "pub_date": "2026-11-28T18:33:43.887Z",
+  "pub_date": "2026-11-28T19:16:32.782Z",
   "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.7.0-beta.7/Architonic_0.7.0-beta.7_arm64.apk",
   "sha256": "ee9db0ac69f5797013c026aa4184edcf89cc07c7b2fc83a6958208d915b94326"
 }
