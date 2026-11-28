@@ -1,11 +1,11 @@
 {
   "version": "0.7.0-beta.7",
   "notes": "- Обновления Windows, Mac и Android публикуются отдельно: одна платформа не ждёт сборку остальных.\n- Android проверяет новые версии и открывает APK в системном установщике.",
-  "pub_date": "2026-11-28T19:14:33.103Z",
+  "pub_date": "2026-11-28T19:23:46.284Z",
   "platforms": {
     "windows-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQlJLaGQ2M0dMcGJ4U3g0RXZkbXZvVld2QWhqQWx2QXB4dTltRkdFNkNoVU5XdFlJRlh0RGpBR25Nb1lTTnlLbDlHaWNXdDAwUXZGTEtFR2RoWEZHa1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzMjczCWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC43LjAtYmV0YS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMC1iZXRhLjcKME00UEtVcEZyQ0ZKZjZmSWhmdm5ud1hiWE1MTnd6U0s2Qm1tK1VOeFlDbC9Ca0wyMUJSaFNNZXdhK3kzdjR1N0pzYThkeGo4OFN2ZERjT0R5L2dEQUE9PQo=",
-      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.7.0-beta.7/Architonic%20Commander_0.7.0-beta.7_x64-setup.exe"
+      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.7.0-beta.7/Architonic.Commander_0.7.0-beta.7_x64-setup.exe"
     }
   }
 }
