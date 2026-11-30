@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0-beta.7",
-  "notes": "- Улучшен переход по тапу на фоновое уведомление Android: добавлен атомарный `ArchitonNotify.takePendingThreadId()` для холодного старта (когда Activity выгружалась из памяти) и команда `threads_get` для автоматического переключения на нужное пространство, сотрудника или совещание, даже если перед сворачиванием была открыта другая вкладка.\n- Ранние ошибки до запуска `agent_loop` в `chat_send` / `chat_reply` (например, недоступный LM Studio или ошибка чтения вложения) теперь тоже пишутся в `recent_chat_errors` и отправляют фоновое уведомление.\n- Локальные JNI-ссылки в `android_notify` обёрнуты в `JNIEnv::with_local_frame(16)`, а отмена группового раунда («Все») кнопкой «Стоп» между спикерами теперь завершается явным `ChatEvent::Done { more: false }`.",
-  "pub_date": "2026-11-30T01:40:03.793Z",
-  "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.0-beta.7/Architonic_0.9.0-beta.7_arm64.apk",
-  "sha256": "ece60fd9f6052ea7462000abf8e75732cdd7b3b728b06a64c48dba89ed41e77a"
+  "version": "0.9.0-beta.8",
+  "notes": "- При тапе по фоновому уведомлению на узком экране телефона (`compact`, внешний экран Z Fold) шторка чата (`data-pane=\"chat\"`) теперь открывается автоматически даже со стартового экрана пространств или после холодного запуска, а смена сотрудника при переходе в тему происходит без мелькания верхней темы на 1 кадр.",
+  "pub_date": "2026-11-30T01:49:29.865Z",
+  "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.0-beta.8/Architonic_0.9.0-beta.8_arm64.apk",
+  "sha256": "538ec111d5eac6c898c3a1133f11ff0e0fa09fa71c868d0d6134f8179a39edf6"
 }
