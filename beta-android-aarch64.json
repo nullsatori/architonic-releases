@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0-beta.6",
-  "notes": "- Перевод фоновых уведомлений на Android на прямой нативный вызов из Rust через JNI (`android_notify` → `MainActivity.notifyFromNative`): уведомление с фирменной вибрацией Architonic (`«тик-тик… тум»`) теперь приходит гарантированно даже при жёсткой паузе/заморозке WebView в фоне (Samsung OneUI / Doze), без дублирования со стороны JS.\n- Добавлена монохромная векторная иконка уведомлений в статус-баре Android (`ic_stat_architonic.xml` вместо полноцветного лаунчера) и переход по тапу на уведомление сразу в нужную тему (`onNewIntent` → `architon://open-thread`).\n- Исправлены 4 крайних сценария фоновой работы чата: монотонная нумерация `seq` для батчей `chat:chunk` и `chat_active` (исключает дублирование хвоста текста при возврате посреди стрима), окно защиты свежеотправленного запроса при открытии системного диалога разрешений, восстановление текста фоновой ошибки через `chat_active.recentErrors` при потере `chat:error`, а также `V4First` DNS + `connect_timeout` для всех нестримовых запросов OpenRouter (`/models`, `/key`, `/credits`).",
-  "pub_date": "2026-11-30T01:25:01.251Z",
-  "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.0-beta.6/Architonic_0.9.0-beta.6_arm64.apk",
-  "sha256": "dc286bc5e6daa5c60365a9e04f14f3ea389e63cc9a48ed4c8f72c2605545baa9"
+  "version": "0.9.0-beta.7",
+  "notes": "- Улучшен переход по тапу на фоновое уведомление Android: добавлен атомарный `ArchitonNotify.takePendingThreadId()` для холодного старта (когда Activity выгружалась из памяти) и команда `threads_get` для автоматического переключения на нужное пространство, сотрудника или совещание, даже если перед сворачиванием была открыта другая вкладка.\n- Ранние ошибки до запуска `agent_loop` в `chat_send` / `chat_reply` (например, недоступный LM Studio или ошибка чтения вложения) теперь тоже пишутся в `recent_chat_errors` и отправляют фоновое уведомление.\n- Локальные JNI-ссылки в `android_notify` обёрнуты в `JNIEnv::with_local_frame(16)`, а отмена группового раунда («Все») кнопкой «Стоп» между спикерами теперь завершается явным `ChatEvent::Done { more: false }`.",
+  "pub_date": "2026-11-30T01:40:03.793Z",
+  "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.0-beta.7/Architonic_0.9.0-beta.7_arm64.apk",
+  "sha256": "ece60fd9f6052ea7462000abf8e75732cdd7b3b728b06a64c48dba89ed41e77a"
 }
