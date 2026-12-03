@@ -1,11 +1,11 @@
 {
-  "version": "0.9.4",
-  "notes": "- Полностью исправлено отображение интерфейса на macOS 12 Monterey (`Safari 15` / `WKWebView`): добавлены точные `rgba`-фолбэки для всех полупрозрачных слоёв и нативного стекла окна (убраны сплошные белые/чёрные/бежевые заливки на плитках пространств, выбранной теме, поле ввода, кнопках, ховере иконок и выпадающих списках), а SVG-заливки графиков пульса, статистики и полигонов полей переведены на стандартный `fillOpacity` (исчезли чёрные треугольники на графике активности).\n- Все оставшиеся системные выпадающие списки (`<select>` выбора роли в «Настройки → Синхронизация» и поля в карточке подтверждения) заменены на единый стилизованный `SelectMenu` (убраны чужеродные глянцевые кнопки macOS Aqua на всех версиях macOS).\n- Выпадающее меню выбора глубины рассуждений (`ReasoningPicker`) вынесено в портал поверх чата, чтобы баннер «Откройте настройки и сохраните ключ OpenRouter» больше не перекрывал верх списка.",
-  "pub_date": "2026-12-03T20:32:06.699Z",
+  "version": "0.9.5",
+  "notes": "- Исправлено вертикальное выравнивание логотипа `Architon` и разделителя в шапке боковой панели на macOS (убран сбой `flex` внутри `<button>` в WebKit).\n- Исправлена анимация подчёркивания вкладок в «Настройках» и агромодуле на macOS (`Safari` / `WKWebView`): измерение переведено на прямую кнопку вкладки, а скольжение линии выполняется одним GPU-переходом `translate3d` + `scaleX` без рывков.\n- Все 7 встроенных сотрудников при обновлении принудительно переключаются на рекомендуемые модели (`Архитектор` и `Философ` → `Claude Sonnet 5.5`, `Аналитик` → `Gemini 4 Carbon`, `Критик` → `Claude Opus 5.5` + `XHigh`, `Исследователь` и `Агроном` → `Gemini 4 Hydrogen`, `Юрист` → `GPT-6.2 Sol`) с записью свежей метки синхронизации между Windows, macOS и Android.",
+  "pub_date": "2026-12-03T21:22:28.838Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQllCY1lQUEMvL05tbk1udFF0QmNLalFKSWY3TUlmQzZkeWtJNzZjR1QvMXhBL1o2ajRXbnFyMmlIL001OVhya1JNdFlESFh5OUxEaTgrMUd2eDFLckFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5OTI2CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuOS40Cm9HWW1VcE5QRUpFSUpOSDhKSDd5WEZCenp6UTVKcHRHTFZJcFRTenpwV3B0dU1IYy9QN21haWtqbFZSWVpEaEJ0YmtTUmpnblhUbis4VDNzVUdyUUJRPT0K",
-      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.4/Architonic.Commander.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQmNZOENRdE9OSHhuWElvMXhiLzFhV1haTWs0S0lWeWJsRC9ObWEvWGlHMjRzWjN1cThLUEFVOTBPbmpwVE9KaU9KVGtmaWs4SWtrVkg5aUVtYUdlYUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzMyOTQ4CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuOS41CmNWMXppS0pwNWtvbFJuZ0t0cTdnQ1B3ZXlsN2pFV2tBRHlGUm5jdXE5amtvYjRsZm8rOHFOVlBQbDhNdHpzd1ZJaXEyaCsvbE5hbStIaWNRZzNjNUFnPT0K",
+      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.5/Architonic.Commander.app.tar.gz"
     }
   }
 }
