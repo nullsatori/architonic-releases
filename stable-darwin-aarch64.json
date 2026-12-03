@@ -1,10 +1,10 @@
 {
   "version": "0.9.4",
   "notes": "- Полностью исправлено отображение интерфейса на macOS 12 Monterey (`Safari 15` / `WKWebView`): добавлены точные `rgba`-фолбэки для всех полупрозрачных слоёв и нативного стекла окна (убраны сплошные белые/чёрные/бежевые заливки на плитках пространств, выбранной теме, поле ввода, кнопках, ховере иконок и выпадающих списках), а SVG-заливки графиков пульса, статистики и полигонов полей переведены на стандартный `fillOpacity` (исчезли чёрные треугольники на графике активности).\n- Все оставшиеся системные выпадающие списки (`<select>` выбора роли в «Настройки → Синхронизация» и поля в карточке подтверждения) заменены на единый стилизованный `SelectMenu` (убраны чужеродные глянцевые кнопки macOS Aqua на всех версиях macOS).\n- Выпадающее меню выбора глубины рассуждений (`ReasoningPicker`) вынесено в портал поверх чата, чтобы баннер «Откройте настройки и сохраните ключ OpenRouter» больше не перекрывал верх списка.",
-  "pub_date": "2026-12-03T19:14:15.276Z",
+  "pub_date": "2026-12-03T20:32:06.699Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQlU5RGE2MzJkUFFBRjJ6MG9kcHdoR242OE54NkR5TFE1SXJZVTJVMGRMdnordllGeXRuTDlpQ0xOKyt4LzROOUI1YWJ2RFh6YVVnMW95OWsvSm5kakE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4NjYwCWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuOS4zCnFrK3IyU0xxYXFJNkFJMXZYS1Aza3BpNGhyZG8xZ1p3V0RvNGxpaHNCY0NTZktSQ3ZESTdnbnRjaER2eHRjL2gxQkQ0MmkyZ3I1S0M2S1FGZ3dCeUJRPT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQllCY1lQUEMvL05tbk1udFF0QmNLalFKSWY3TUlmQzZkeWtJNzZjR1QvMXhBL1o2ajRXbnFyMmlIL001OVhya1JNdFlESFh5OUxEaTgrMUd2eDFLckFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI5OTI2CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuOS40Cm9HWW1VcE5QRUpFSUpOSDhKSDd5WEZCenp6UTVKcHRHTFZJcFRTenpwV3B0dU1IYy9QN21haWtqbFZSWVpEaEJ0YmtTUmpnblhUbis4VDNzVUdyUUJRPT0K",
       "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.4/Architonic.Commander.app.tar.gz"
     }
   }
