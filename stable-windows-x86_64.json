@@ -1,10 +1,10 @@
 {
   "version": "0.9.6",
   "notes": "- Исправлено залипание всплывающих подсказок и ховер-подсветки на кнопках в шапке чата («Сжать в новую тему», «Откатить последнюю пару») и на `disabled`-кнопках на macOS/WebKit: проброшен `disabled` в `Tooltip`, добавлен глобальный `pointermove`-контроль границ для автоматического скрытия подсказки при потере `pointerleave`, а подложка кнопок-иконок переведена на `transform: scale(...)` (без залипания на Safari 15).\n- В разделе «Поля → Погода» исправлен расчёт окон опрыскивания в мороз: отрицательные и нулевые температуры (`≤ 0 °C`) теперь запрещают обработку круглосуточно (убраны ложные ночные окна при `-3…-8 °C` и `100%` заморозке), а в статусе окна вместо сырого ISO (`2026-12-04T00:00`) показывается компактная русская дата (`4 дек, 00:00–05:00`).\n- В полосе прогноза погоды (`HorizontalScroll`) добавлен Safari 15-фолбэк для Tailwind v4 градиентов `in oklab` и улучшен контраст круглой кнопки прокрутки с плавным боковым фейдом, чтобы стрелка не наезжала на текст крайней карточки.\n- В «Поля → Анкета» скрыты системные стрелки `[▲▼]` у числового поля «Год сева / посадки», координаты «Центр» больше не рвутся на две строки, а площадь в выпадающем списке полей форматируется единообразно через запятую.",
-  "pub_date": "2026-12-03T22:07:42.033Z",
+  "pub_date": "2026-12-03T22:20:44.569Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQmVzUGVnNzN4cTF1bWd0T1BDNytwU3ZEL0c2VzNBdWoyelUxNEtXWGxFT0tNOGdNSVVTTm9nTy9yaVJZWS9nWGRKa1ZLMysxS25CWnVCMEt0TENMQnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM1NjYxCWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC45LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS42ClI5ZG1WUk16cjV4ZVVvV3pQT2NydTZGcVMyTHA1ZEczQjJlcE9aamd2akhlK3hSSTJTblhoYS9ORjVxSHcybTlUd3B4Mml2emdIS0J6S2tTRnN1R0R3PT0K",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQmFtQzBrbk1xTkNnT2lESStkN2UyNlp2VnlnOWR0NVltOFVnaEhzTlo1L0l4K3E0dy9wM2ZHakxuM1ZRSG5JUGdiNVA1Q3I3OXVGWjU1T2pkMzk0amdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM2NDQ0CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC45LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS42CkpaK25mazRMZmkxNjZQb2JuSk9rS1FSOThLVkZpNFF1STZTNjNEZlZpZ1NhZjFkbStvampuM1lZSUMzZGVzRzBYZ3BkZGlzdDhhNXd0bXM5NUhrc0NnPT0K",
       "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.6/Architonic.Commander_0.9.6_x64-setup.exe"
     }
   }
