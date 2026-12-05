@@ -1,11 +1,11 @@
 {
-  "version": "0.9.9",
-  "notes": "- Поиск по карте теперь по умолчанию использует Яндекс Геокодер: результаты кэшируются, одинаковые запросы не повторяются, а дневной бюджет запросов ограничен. Если Яндекс недоступен или лимит исчерпан, поиск автоматически переходит на запасные сервисы (Photon, Nominatim, Open-Meteo).\n- Подсказки поиска теперь появляются после короткой паузы в наборе, чтобы не тратить запросы на каждую букву.",
-  "pub_date": "2026-12-05T05:40:06.045Z",
+  "version": "0.9.11",
+  "notes": "- Длинные переписки стали заметно дешевле и быстрее: приложение запоминает уже прочитанную часть диалога и не заставляет модель перечитывать историю заново на каждом ответе. В строке под полем ввода и в статистике теперь видно, какая доля контекста взялась из кэша.\n- Фотографии в длинных темах больше не пропадают и не вызывают ошибку перегрузки: старые снимки аккуратно хранятся в облегчённом виде, а если модели нужно разглядеть мелкий текст или детали, она сама откроет нужное фото в полном качестве. Вернуть любое фото в полный размер можно и вручную — кнопкой глаза в панели «Файлы».\n- Карточки погоды, карты полей, графики NDVI и сводки по задачам теперь собираются быстрее и без лишних трат на ответы модели.\n- Документы и таблицы расходуют меньше памяти в диалоге: текстовые PDF читаются напрямую (сканы и чертежи по-прежнему видны целиком), а большие таблицы Excel и CSV открываются по частям и с поиском нужных строк.\n- Режим «Авто» теперь сам подбирает глубину обдумывания: для сложных и важных вопросов включает максимум внимания, а на коротких уточнениях не тратит лишнее время. Сжатие темы в выжимку тоже работает экономнее, сохраняя полное качество активной модели.\n- Обновления теперь скачиваются тихо в фоне сразу после запуска: как только новая версия готова, на экране появляется аккуратная кнопка «Обновить» — достаточно одного нажатия, без похода в настройки.",
+  "pub_date": "2026-12-05T19:49:32.040Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQldLd1lIS0dqWU5GZ0t3QzU4cUYwRlREZXBQUFJ0WEh3SlFBSmI0bkN1Rm1ickdjeEZ2UzFuczB6djZNN0NtWk1CMDJsOFZscG9MbzBxamRETW52QlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ5MjA1CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC45LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS45ClR0WjBDbXpZTndnOU9yZmZSNDBiaTBFRmtMbm1RdDJ5Z3NPVmNLS1Yzb1ZQOTdMSlorVXZ0a2FxUFZRNm1ENFRpQzFCQjA2emZCOTBGdFNTNVJkVkJ3PT0K",
-      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.9/Architonic.Commander_0.9.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQlg0TnYrdzU2WjFqTGpjVE8xUzFYZWZoQnZyVzlpeENXWEduOWxRV0xoTFJWSm5GYnFvVkZJYmpGZGUwMGg3VnhkT0IzM2ZTS3F3Wndoc0lMUmVDWEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTAwMTcxCWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC45LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMTEKczdTRjF0Nm4zaTZ2ZWY4ODFIcmZLQlhjTC9mZ0ZyNitQSmZRWDh0ZjZHOUh3cmMyNVhLVWRJWlNidXJJcDhkK29VZWY4Qk56NXFPR2xxOXVuSmNYQ0E9PQo=",
+      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.11/Architonic.Commander_0.9.11_x64-setup.exe"
     }
   }
 }
