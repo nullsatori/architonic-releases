@@ -1,11 +1,11 @@
 {
-  "version": "0.9.7",
-  "notes": "- Исправлено наложение плашки баланса OpenRouter на кнопку поиска на раскрытом складном телефоне.",
-  "pub_date": "2026-12-04T15:39:08.050Z",
+  "version": "0.9.9",
+  "notes": "- Поиск по карте теперь по умолчанию использует Яндекс Геокодер: результаты кэшируются, одинаковые запросы не повторяются, а дневной бюджет запросов ограничен. Если Яндекс недоступен или лимит исчерпан, поиск автоматически переходит на запасные сервисы (Photon, Nominatim, Open-Meteo).\n- Подсказки поиска теперь появляются после короткой паузы в наборе, чтобы не тратить запросы на каждую букву.",
+  "pub_date": "2026-12-05T05:40:06.045Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQmRaVDIyUk9JRWtQRFREVEFkRUVZRWs1ZiszM0V6SGorVnM1NTZ3ZHBjRy9tb3lSczlCbDc1WFhBY3VJZHpXRkR2dE5QalBYWGptN2g4ZGZVSXNaaFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4NzQ3CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC45LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS43CndCMGZyS3dJU2xIbExTNSs0YkNIWm5WajNOT20xaDRkVFREVHJ0L0ZmSUpObjlCYlQwOVowcVdIekJ1Mk1OWnI3SWpKSmpLUkhhaTkreHIwTEpJL0NBPT0K",
-      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.7/Architonic.Commander_0.9.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQldLd1lIS0dqWU5GZ0t3QzU4cUYwRlREZXBQUFJ0WEh3SlFBSmI0bkN1Rm1ickdjeEZ2UzFuczB6djZNN0NtWk1CMDJsOFZscG9MbzBxamRETW52QlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ5MjA1CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC45LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS45ClR0WjBDbXpZTndnOU9yZmZSNDBiaTBFRmtMbm1RdDJ5Z3NPVmNLS1Yzb1ZQOTdMSlorVXZ0a2FxUFZRNm1ENFRpQzFCQjA2emZCOTBGdFNTNVJkVkJ3PT0K",
+      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.9.9/Architonic.Commander_0.9.9_x64-setup.exe"
     }
   }
 }
