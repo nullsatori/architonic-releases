@@ -1,11 +1,11 @@
 {
-  "version": "0.11.1",
-  "notes": "- Исправлен индикатор онлайн-статуса устройств в «Настройки → Синхронизация»: после подтверждения условий зарубежного сервера ретрансляции точки устройств сразу переключаются на зелёный по живому статусу WebSocket-подключения, а не залипают в сером состоянии из-за раннего кэша при подключении.\n- Исправлено отображение настроек веб-поиска при выборе провайдера: при предпросмотре карточки Yandex Cloud, Cloud.ru или локального режима (пока активен другой провайдер) больше не показывается тумблер «Поиск через OpenRouter» от предыдущего провайдера, а до подтверждения ст. 12 152-ФЗ тумблеры веб-поиска OpenRouter заблокированы.",
-  "pub_date": "2026-12-07T00:28:39.415Z",
+  "version": "0.11.2",
+  "notes": "- Погода по любому региону без привязки к полю: Агроном теперь умеет запрашивать прогноз погоды по произвольному городу, району, области или направлению (например, «север Воронежской области») и координатам, с локальным дисковым кэшем и бесплатным обновлением закреплённых погодных панелей.\n- Сохранение всего ответа в заметки и файл в один клик: под каждым ответом ассистента на ПК и телефоне появилась кнопка закладки для сохранения полного ответа (с аккуратной выжимкой панелей без сырого JSON), кнопки действий под сообщением стали заметнее в покое, а сборка заметок в Word (`.docx`) теперь полностью форматирует заголовки, списки, таблицы и разделители.\n- Большой пакет улучшений для macOS и Safari 15 (macOS 12.3+ Monterey): исправлено восстановление позиции окна и полноэкранного режима на Retina + внешних мониторах, отмена установки обновления больше не отцепляет рабочую папку, починены голосовой ввод (`AudioContext` + Bluetooth HFP), плавный зум трекпадом на спутниковой карте, копирование внутри диалогов, хоткеи `⌘B`/`⌘D` из поля ввода, IME-ввод и адаптация шапки чата под Safari 15.6.",
+  "pub_date": "2026-12-07T19:22:28.601Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQlhiWHZoNCt0ZkF5b1dNS3NmZFJQOW5DQVc0dUc3ZlpRRGJBeXgxUWxlcFdPekdicmljT1FxWjZKZElMSGlRbXNQcE1HdDEwck5VVkVoT1JUYzBiOGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjAzMzE5CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC4xMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjEKNzFYYUxvWk03anM1RWd5RWFSRitGVTk5MkdqNEhOR20zNDdQcTgyb1RoMDQ5SlpXb3hveHRlR2txT1RacWJZSFRWdjlRNW9HcmladytiQUY4blljQUE9PQo=",
-      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.11.1/Architonic.Commander_0.11.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNDRvQm01TTVsQlVTMEFoQmE0enFHK25CeUdNcGVPV280VzM5dEdXS2RxczBvNWdtSWhCU0tCbGdNdGVidnpCS2xydW1IRHN4MS9lMlJtV3ZwV011RnJlQVdydW5Ic0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcxMzQ4CWZpbGU6QXJjaGl0b25pYyBDb21tYW5kZXJfMC4xMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjIKYlNUaDhUUzBQa1FrRitsaTFKY29zLzdTT1JpVGx2amZ2bTBYWTNra1lCUWNnTTNMQXVEVkxETHFGTExxZFBDa1djREZQRGROYlAwaTVURHlYajNpQXc9PQo=",
+      "url": "https://github.com/nullsatori/architonic-releases/releases/download/v0.11.2/Architonic.Commander_0.11.2_x64-setup.exe"
     }
   }
 }
